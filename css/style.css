@@ -1,0 +1,9 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+body{background-color: rgb(239, 180, 245);}
+color:rgba(255, 255, 255, 0.745) ;
+font-size: 50px;
+img{width: 400px;}{height: 400px;}
+}
